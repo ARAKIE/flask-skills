@@ -1,0 +1,27 @@
+.skill-box {
+  background-color: #fff;
+  padding: 10px;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  width: 400px;
+}
+
+.skill-name {
+  font-weight: bold;
+}
+
+.skill-progress {
+  background-color: #eee;
+  height: 20px;
+  margin-top: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-progress span {
+  display: block;
+  height: 100%;
+  background-color: #4caf50;
+  border-radius: 10px;
+  width: 0%; /* البداية من 0 */
+}

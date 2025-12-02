@@ -1,0 +1,29 @@
+{% extends 'base.html' %} {% block body %}
+<h1>My Skills</h1>
+
+{% for skill in skills %}
+<div class="skill-box">
+  <div class="skill-name">{{ skill.name }}</div>
+  <div class="skill-progress">
+    <span data-width="{{ skill.level }}%"></span>
+  </div>
+</div>
+{% endfor %}
+
+<script>
+  window.onload = function () {
+    const bars = document.querySelectorAll(".skill-progress span");
+
+    bars.forEach((bar) => {
+      let targetWidth = bar.getAttribute("data-width");
+      bar.style.width = "0%";
+
+      setTimeout(() => {
+        bar.style.transition = "width 1.2s ease";
+        bar.style.width = targetWidth;
+      }, 200);
+    });
+  };
+</script>
+
+{% endblock %}
